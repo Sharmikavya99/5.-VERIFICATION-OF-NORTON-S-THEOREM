@@ -1,10 +1,10 @@
-# 5.VERIFICATION-OF-NORTON-S-THEOREM
+## 5.VERIFICATION-OF-NORTON-S-THEOREM
 
-**AIM:**
+## AIM:
 
 To verify Norton’s theorem practically and theoretically for the given DC circuit.
 
-**APPARATUS REQUIRED:**
+## APPARATUS REQUIRED:
 
 1.	Regulated Power supply ( RPS)	(0-30 V)	1
 2.	Voltmeter	(0-30 V) MC	1
@@ -13,34 +13,16 @@ To verify Norton’s theorem practically and theoretically for the given DC circ
 5.	Bread board	---	1
 6.	Multimeter	---	1
 
-**THEORY:**
+## THEORY:
 
-**NORTON’S THEOREM:**
+## NORTON’S THEOREM:
 
 Norton’s theorem states that, ‘a linear two-terminal circuit can be replaced by an equivalent circuit consisting of a current source, IN (=Isc) in parallel with a resistor RN (= RTh), where IN (=Isc) is the short-circuit current through the load terminals and RN is the equivalent resistance at the load terminals when the independent sources are turned off.Norton’s Current, IN or Isc:
 It is the short-circuit current through the load terminals. i.e., IN = Isc
 
 Norton’s Resistance, RN:It is the look-back resistance across the load terminals when all the sources are replaced by their internal resistances. An ideal voltage source is replaced by short- circuiting as its internal resistance is zero. An ideal current source is replaced by open- circuiting as its internal resistance is infinity.
  
-**CIRCUIT DIAGRAM: VERIFICATION OF NORTON’S THEOREM**
-
-**To measure IL**
-
-
-**To measure RTh or RN**
-
-
-
-**To measure IN or Isc**
-
- 
-**Thevenin’s equivalent circuit**
-
-
-**Norton’s equivalent circuit**
-
-
-**PROCEDURE:**
+## PROCEDURE:
 
 1.	Make the connections as per the Circuit Diagram:1
 
@@ -69,37 +51,35 @@ Norton’s Resistance, RN:It is the look-back resistance across the load termina
    	Norton’s Theorem IL = IN * RN / ( RN + RL )
 
 12.	Theoretically verify the Norton’s theorem.
-
-**TABULAR COLUMN: 1**
-To measure I L
-
-Vi (volts)	IL (amps)
-
-**TABULAR COLUMN:2**
-
-To measure RTh or RN
-
-Vi (volts)	RTh (Ω)
+ ## CIRCUIT DIAGRAM AND TABULATIONS: VERIFICATION OF NORTON’S THEOREM
+![WhatsApp Image 2025-10-11 at 23 04 27_4520df70](https://github.com/user-attachments/assets/3d48b5fc-40af-492e-a34c-60e9c27ce9be)![WhatsApp Image 2025-10-11 at 23 04 11_e8ceb4ea](https://github.com/user-attachments/assets/faed86e2-502b-45e6-b0ce-4e485224147a)
 
 
-**TABULAR COLUMN:3**
 
-To measure IN or Isc
 
-Vi (volts)	IN (amps)
-	
-**MODEL CALCULATION:**
+
+
+
+## MODEL CALCULATION:
 
 Practical value of IL (from tabulation 1) =2.3mA
 
-**Verification of Norton’s theorem**
+## Verification of Norton’s theorem
 
 IL = IN * RN / ( RN+ RL ) = 2.43mA
 
 Theoretical calculation of IL ,IN and RTh(RN) for the given circuit:
- 
+## CALCULATIONS:
+![WhatsApp Image 2025-10-12 at 00 01 29_4711ff4c](https://github.com/user-attachments/assets/d0d84f4e-2435-4518-a296-c1bd4b64aacf)![WhatsApp Image 2025-10-12 at 00 03 18_744ef2b1](https://github.com/user-attachments/assets/4e356367-b5f4-4e51-89a6-3a3f75dea28a)
 
 
-**RESULT:**
 
+
+
+
+
+## RESULT:
 Thus Thevenin’s and Norton’s theorem is verified practically and theoretically.
+## MARKS SPLIT UP:
+![WhatsApp Image 2025-10-11 at 23 03 41_c5361dbb](https://github.com/user-attachments/assets/c488ad57-dc8e-42fa-85a0-1d0e0e9712a7)
+
