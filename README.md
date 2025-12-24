@@ -25,19 +25,29 @@ Norton’s Resistance, RN:It is the look-back resistance across the load termina
 **CIRCUIT DIAGRAM: VERIFICATION OF NORTON’S THEOREM**
 
 **To measure IL**
+<img width="1080" height="446" alt="image" src="https://github.com/user-attachments/assets/7b6fcb05-4a0d-415c-be80-6e731f73fd8e" />
 
 
 **To measure RTh or RN**
 
+<img width="1080" height="422" alt="image" src="https://github.com/user-attachments/assets/3bc67cb2-da81-47f0-b9f2-8da53c5c6981" />
 
 
 **To measure IN or Isc**
 
+<img width="1280" height="639" alt="image" src="https://github.com/user-attachments/assets/46fc5328-9c1d-417f-8018-c9aaf654ed8b" />
+
  
 **Thevenin’s equivalent circuit**
 
+<img width="1280" height="650" alt="image" src="https://github.com/user-attachments/assets/f989235a-3479-4bb5-891f-84268739dc1f" />
+
+
 
 **Norton’s equivalent circuit**
+
+<img width="1280" height="652" alt="image" src="https://github.com/user-attachments/assets/5d1c22e7-b9b6-405a-998b-58e91f2e2b9a" />
+
 
 
 **PROCEDURE:**
@@ -73,24 +83,29 @@ Norton’s Resistance, RN:It is the look-back resistance across the load termina
 **TABULAR COLUMN: 1**
 To measure I L
 
-Vi (volts)	IL (amps)
+<img width="1280" height="523" alt="image" src="https://github.com/user-attachments/assets/2ffb0901-91fe-4dbb-8d62-e5da568cf1ec" />
+
 
 **TABULAR COLUMN:2**
 
 To measure RTh or RN
 
-Vi (volts)	RTh (Ω)
+<img width="1280" height="587" alt="image" src="https://github.com/user-attachments/assets/1fb1160c-10e8-43b9-8c32-2c4e085871d6" />
 
 
 **TABULAR COLUMN:3**
 
 To measure IN or Isc
 
-Vi (volts)	IN (amps)
+<img width="1280" height="593" alt="image" src="https://github.com/user-attachments/assets/edd21200-be0f-402e-b9b2-ec8fb4f9e46d" />
+
 	
 **MODEL CALCULATION:**
 
-Practical value of IL (from tabulation 1) =2.3mA
+Practical value of IL (from tabulation 1) =2.68mA
+
+<img width="882" height="1280" alt="image" src="https://github.com/user-attachments/assets/0a0f1d5e-9430-421a-bcc3-9b40147808cf" />
+
 
 **Verification of Norton’s theorem**
 
@@ -98,8 +113,12 @@ IL = IN * RN / ( RN+ RL ) = 2.43mA
 
 Theoretical calculation of IL ,IN and RTh(RN) for the given circuit:
  
+<img width="882" height="1280" alt="image" src="https://github.com/user-attachments/assets/3325b49d-cd5f-47bd-9054-1dec2a0c7569" />
 
 
 **RESULT:**
+
+<img width="1080" height="567" alt="image" src="https://github.com/user-attachments/assets/f7a47257-b56e-4a24-8d35-b7e31be5138b" />
+
 
 Thus Thevenin’s and Norton’s theorem is verified practically and theoretically.
