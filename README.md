@@ -25,19 +25,22 @@ Norton’s Resistance, RN:It is the look-back resistance across the load termina
 **CIRCUIT DIAGRAM: VERIFICATION OF NORTON’S THEOREM**
 
 **To measure IL**
+<img width="1600" height="928" alt="image" src="https://github.com/user-attachments/assets/c224d135-2e40-4ff0-b16c-58f152246b82" />
 
 
 **To measure RTh or RN**
+<img width="1600" height="637" alt="image" src="https://github.com/user-attachments/assets/dc49e4f5-a9e1-4c89-a5e2-1ba8211f1007" />
 
 
 
 **To measure IN or Isc**
+<img width="1600" height="599" alt="image" src="https://github.com/user-attachments/assets/32d28085-032f-45ab-b864-dee11a073f20" />
 
- 
-**Thevenin’s equivalent circuit**
+
 
 
 **Norton’s equivalent circuit**
+<img width="1600" height="778" alt="image" src="https://github.com/user-attachments/assets/e2ede754-76c6-488e-9628-223409d65286" />
 
 
 **PROCEDURE:**
@@ -74,12 +77,14 @@ Norton’s Resistance, RN:It is the look-back resistance across the load termina
 To measure I L
 
 Vi (volts)	IL (amps)
+<img width="1446" height="528" alt="image" src="https://github.com/user-attachments/assets/23296909-4def-4533-89ee-fbd740e9da7a" />
 
 **TABULAR COLUMN:2**
 
 To measure RTh or RN
 
 Vi (volts)	RTh (Ω)
+<img width="1536" height="552" alt="image" src="https://github.com/user-attachments/assets/feb29512-e369-4047-958d-9022a88b4c92" />
 
 
 **TABULAR COLUMN:3**
@@ -87,19 +92,22 @@ Vi (volts)	RTh (Ω)
 To measure IN or Isc
 
 Vi (volts)	IN (amps)
+<img width="1536" height="710" alt="image" src="https://github.com/user-attachments/assets/98e14aaf-0f6a-43b5-ab14-5cd0c0fb4851" />
 	
 **MODEL CALCULATION:**
 
-Practical value of IL (from tabulation 1) =2.3mA
+Practical value of IL (from tabulation 1) =2.43mA
+
 
 **Verification of Norton’s theorem**
 
 IL = IN * RN / ( RN+ RL ) = 2.43mA
 
 Theoretical calculation of IL ,IN and RTh(RN) for the given circuit:
- 
+<img width="797" height="1280" alt="image" src="https://github.com/user-attachments/assets/6861f00c-1e39-4bb7-9018-efa66a36f12e" />
 
 
 **RESULT:**
 
 Thus Thevenin’s and Norton’s theorem is verified practically and theoretically.
+<img width="1280" height="330" alt="image" src="https://github.com/user-attachments/assets/d7551ba4-dab2-47a4-a291-b1c507cfc980" />
