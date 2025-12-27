@@ -23,6 +23,9 @@ It is the short-circuit current through the load terminals. i.e., IN = Isc
 Norton’s Resistance, RN:It is the look-back resistance across the load terminals when all the sources are replaced by their internal resistances. An ideal voltage source is replaced by short- circuiting as its internal resistance is zero. An ideal current source is replaced by open- circuiting as its internal resistance is infinity.
  
 **CIRCUIT DIAGRAM: VERIFICATION OF NORTON’S THEOREM**
+<img width="1280" height="575" alt="image" src="https://github.com/user-attachments/assets/19ab4a3d-07a3-4a69-a10e-617a2ed8be30" />
+<img width="1280" height="575" alt="image" src="https://github.com/user-attachments/assets/c4e85e5b-7d7c-4707-9c64-44245ec6dd3b" />
+<img width="1280" height="575" alt="image" src="https://github.com/user-attachments/assets/d89d919a-d5dd-4d8b-ae78-f1c9dec25529" />
 
 **To measure IL**
 
